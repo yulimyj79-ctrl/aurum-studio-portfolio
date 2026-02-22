@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="신유림 웹 디자이너 개인정보처리방침 – 수집하는 개인정보 항목, 이용 목적, 보유 기간 등을 안내합니다." />
+    <title>개인정보처리방침 | AURUM STUDIO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Noto+Serif+KR:wght@300;400;500&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* ── Policy-page extras ── */
+        .policy-hero {
+            padding-block: 9rem 4rem;
+            background: radial-gradient(ellipse 80% 60% at 50% 0%, #2e2410 0%, var(--dark) 65%);
+            text-align: center;
+        }
+
+        .policy-hero__label {
+            font-family: var(--ff-ui);
+            font-size: .75rem;
+            letter-spacing: .25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: .75rem;
+        }
+
+        .policy-hero__title {
+            font-family: var(--ff-display);
+            font-size: clamp(2rem, 5vw, 3.25rem);
+            font-weight: 600;
+            color: var(--off-white);
+        }
+
+        .policy-hero__title em {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .policy-hero__date {
+            margin-top: .75rem;
+            font-family: var(--ff-ui);
+            font-size: .8rem;
+            color: var(--text-light);
+        }
+
+        /* ── Policy body ── */
+        .policy-body {
+            max-width: 780px;
+            margin-inline: auto;
+            padding-block: 4rem 6rem;
+            padding-inline: clamp(1.25rem, 5vw, 2rem);
+        }
+
+        .policy-toc {
+            background: var(--dark-3);
+            border: 1px solid rgba(212, 175, 55, .2);
+            border-radius: var(--radius);
+            padding: 1.5rem 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .policy-toc__title {
+            font-family: var(--ff-ui);
+            font-size: .75rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .policy-toc ol {
+            list-style: decimal;
+            padding-left: 1.25rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: .35rem .5rem;
+        }
+
+        .policy-toc a {
+            font-family: var(--ff-ui);
+            font-size: .85rem;
+            color: var(--text-light);
+            transition: color .2s;
+        }
+
+        .policy-toc a:hover {
+            color: var(--gold);
+        }
+
+        .policy-section {
+            margin-bottom: 3rem;
+        }
+
+        .policy-section h2 {
+            font-family: var(--ff-display);
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--off-white);
+            border-left: 3px solid var(--gold);
+            padding-left: .85rem;
+            margin-bottom: 1rem;
+            scroll-margin-top: 6rem;
+        }
+
+        .policy-section p,
+        .policy-section li {
+            font-size: .9rem;
+            color: var(--text-light);
+            line-height: 1.85;
+            margin-bottom: .6rem;
+        }
+
+        .policy-section ul,
+        .policy-section ol {
+            padding-left: 1.25rem;
+            list-style: disc;
+            margin-bottom: .8rem;
+        }
+
+        .policy-section ol {
+            list-style: decimal;
+        }
+
+        .policy-section strong {
+            color: var(--off-white);
+            font-weight: 500;
+        }
+
+        .policy-section table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: .85rem;
+            margin-block: 1rem;
+        }
+
+        .policy-section th,
+        .policy-section td {
+            border: 1px solid var(--dark-4);
+            padding: .65rem .9rem;
+            text-align: left;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .policy-section th {
+            background: var(--dark-3);
+            color: var(--gold);
+            font-family: var(--ff-ui);
+            font-size: .75rem;
+            letter-spacing: .08em;
+            font-weight: 500;
+        }
+
+        .policy-contact-box {
+            background: var(--dark-3);
+            border: 1px solid rgba(212, 175, 55, .2);
+            border-radius: var(--radius);
+            padding: 1.5rem 2rem;
+            margin-top: 1rem;
+        }
+
+        .policy-contact-box p {
+            margin: 0;
+        }
+
+        .policy-contact-box a {
+            color: var(--gold);
+        }
+
+        .policy-contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .policy-nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .4rem;
+            font-family: var(--ff-ui);
+            font-size: .8rem;
+            color: var(--text-light);
+            transition: color .25s;
+            margin-bottom: 2rem;
+        }
+
+        .policy-nav-btn:hover {
+            color: var(--gold);
+        }
+
+        @media(max-width:600px) {
+            .policy-toc ol {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header scrolled" id="header">
+        <div class="header__inner container">
+            <a href="index.html" class="logo" aria-label="AURUM STUDIO 홈">
+                <span class="logo__icon">✦</span>
+                <span class="logo__text">AURUM<em>STUDIO</em></span>
+            </a>
+            <nav class="nav" aria-label="주요 메뉴">
+                <ul class="nav__list">
+                    <li><a href="index.html#about" class="nav__link">소개</a></li>
+                    <li><a href="index.html#portfolio" class="nav__link">작품</a></li>
+                    <li><a href="index.html#reviews" class="nav__link">후기</a></li>
+                    <li><a href="index.html#faq" class="nav__link">FAQ</a></li>
+                    <li><a href="index.html#contact" class="nav__link">연락처</a></li>
+                </ul>
+                <a href="index.html#contact" class="btn btn--gold btn--sm">문의하기</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="policy-hero">
+        <div class="container">
+            <p class="policy-hero__label">✦ Legal</p>
+            <h1 class="policy-hero__title">개인정보<em>처리방침</em></h1>
+            <p class="policy-hero__date">시행일자: 2026년 03월 02일 &nbsp;|&nbsp; 버전: 1.0</p>
+        </div>
+    </section>
+
+    <!-- BODY -->
+    <main class="policy-body">
+        <a href="index.html" class="policy-nav-btn">← 홈으로 돌아가기</a>
+
+        <!-- 목차 -->
+        <nav class="policy-toc" aria-label="목차">
+            <p class="policy-toc__title">목차</p>
+            <ol>
+                <li><a href="#s1">개인정보 수집 항목</a></li>
+                <li><a href="#s2">수집 및 이용 목적</a></li>
+                <li><a href="#s3">보유 및 이용 기간</a></li>
+                <li><a href="#s4">제3자 제공</a></li>
+                <li><a href="#s5">처리 위탁</a></li>
+                <li><a href="#s6">정보주체의 권리</a></li>
+                <li><a href="#s7">개인정보 파기</a></li>
+                <li><a href="#s8">안전성 확보 조치</a></li>
+                <li><a href="#s9">쿠키 사용</a></li>
+                <li><a href="#s10">개인정보 보호책임자</a></li>
+                <li><a href="#s11">권익침해 구제방법</a></li>
+                <li><a href="#s12">방침 변경 고지</a></li>
+            </ol>
+        </nav>
+
+        <!-- 1 -->
+        <div class="policy-section" id="s1">
+            <h2>제1조 수집하는 개인정보 항목</h2>
+            <p>AURUM STUDIO(이하 "스튜디오")는 상담 신청, 서비스 제공 및 계약 이행을 위해 아래와 같은 개인정보를 수집합니다.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>구분</th>
+                        <th>수집 항목</th>
+                        <th>수집 방법</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>필수</strong></td>
+                        <td>성명, 이메일 주소, 문의 내용</td>
+                        <td>홈페이지 문의 양식</td>
+                    </tr>
+                    <tr>
+                        <td>선택</td>
+                        <td>전화번호, 희망 서비스 유형</td>
+                        <td>홈페이지 문의 양식</td>
+                    </tr>
+                    <tr>
+                        <td>자동 수집</td>
+                        <td>IP 주소, 브라우저 종류, 방문 일시, 서비스 이용 기록</td>
+                        <td>서비스 이용 시 자동 생성</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>스튜디오는 만 14세 미만 아동의 개인정보를 수집하지 않으며, 서비스 이용 관련 최소한의 정보만 수집합니다.</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="policy-section" id="s2">
+            <h2>제2조 개인정보 수집 및 이용 목적</h2>
+            <p>수집한 개인정보는 다음 목적에만 이용됩니다.</p>
+            <ul>
+                <li>상담 신청 확인 및 견적 안내, 계약 체결</li>
+                <li>서비스 제공 및 납품 과정에서의 연락</li>
+                <li>청구서 발행 및 대금 수령</li>
+                <li>서비스 개선 및 신규 서비스 개발에 관한 통계 분석(식별 불가 처리 후 사용)</li>
+                <li>법령 의무 이행 및 분쟁 해결</li>
+            </ul>
+            <p>위 목적 이외의 용도로 개인정보를 이용하거나, 동의 없이 제3자에게 제공하지 않습니다.</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="policy-section" id="s3">
+            <h2>제3조 개인정보 보유 및 이용 기간</h2>
+            <p>원칙적으로 개인정보는 수집·이용 목적이 달성된 후 즉시 파기합니다. 단, 관계 법령에 따라 보존할 필요가 있는 경우에는 일정 기간 보존합니다.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>보존 근거</th>
+                        <th>보존 항목</th>
+                        <th>보존 기간</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>전자상거래법</td>
+                        <td>계약·청약철회 기록</td>
+                        <td>5년</td>
+                    </tr>
+                    <tr>
+                        <td>전자상거래법</td>
+                        <td>대금결제 및 재화 공급 기록</td>
+                        <td>5년</td>
+                    </tr>
+                    <tr>
+                        <td>전자상거래법</td>
+                        <td>소비자 불만·분쟁처리 기록</td>
+                        <td>3년</td>
+                    </tr>
+                    <tr>
+                        <td>통신비밀보호법</td>
+                        <td>웹사이트 방문 기록(로그)</td>
+                        <td>3개월</td>
+                    </tr>
+                    <tr>
+                        <td>회원 동의</td>
+                        <td>마케팅 수신 동의 기록</td>
+                        <td>동의 철회 시까지</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 4 -->
+        <div class="policy-section" id="s4">
+            <h2>제4조 개인정보의 제3자 제공</h2>
+            <p>스튜디오는 정보주체의 동의 없이 개인정보를 외부에 제공하지 않습니다. 다만, 아래의 경우는 예외입니다.</p>
+            <ul>
+                <li>정보주체가 사전에 동의한 경우</li>
+                <li>법령의 규정에 따르거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
+            </ul>
+        </div>
+
+        <!-- 5 -->
+        <div class="policy-section" id="s5">
+            <h2>제5조 개인정보 처리 위탁</h2>
+            <p>스튜디오는 원활한 서비스 운영을 위해 아래와 같이 개인정보 처리 업무를 위탁하고 있습니다.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>위탁 업체</th>
+                        <th>위탁 업무</th>
+                        <th>보유 기간</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Formspree, Inc.</td>
+                        <td>이메일 문의 폼 수신 및 전달</td>
+                        <td>목적 달성 후 즉시 파기</td>
+                    </tr>
+                    <tr>
+                        <td>Google LLC</td>
+                        <td>웹사이트 접속 통계 분석 (Google Analytics)</td>
+                        <td>26개월</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>위탁 계약 체결 시 개인정보 보호법에 따라 위탁업무 수행 목적 외 개인정보 처리 금지, 기술적·관리적 보호조치, 재위탁 제한 등을 명시합니다.</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="policy-section" id="s6">
+            <h2>제6조 정보주체의 권리·의무 및 행사 방법</h2>
+            <p>정보주체는 스튜디오에 대해 언제든지 다음 각 호의 개인정보 보호 관련 권리를 행사할 수 있습니다.</p>
+            <ol>
+                <li>개인정보 열람 요구</li>
+                <li>오류 등이 있을 경우 정정 요구</li>
+                <li>삭제 요구</li>
+                <li>처리 정지 요구</li>
+            </ol>
+            <p>권리 행사는 서면, 이메일(<strong>hello@aurumstudio.kr</strong>) 등을 통해 하실 수 있으며, 스튜디오는 이에 대해 지체 없이 조치하겠습니다.</p>
+            <p>정보주체가 개인정보의 오류 등에 대한 정정 또는 삭제를 요구한 경우 해당 처리가 완료될 때까지 해당 개인정보를 이용하거나 제공하지 않습니다.</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="policy-section" id="s7">
+            <h2>제7조 처리하는 개인정보의 파기</h2>
+            <p>스튜디오는 보유 기간 경과, 처리 목적 달성 등 개인정보가 불필요하게 되었을 때는 지체 없이 해당 개인정보를 파기합니다.</p>
+            <ul>
+                <li><strong>전자적 파일 형태</strong>: 복원이 불가능한 방법으로 영구 삭제</li>
+                <li><strong>종이 문서</strong>: 분쇄기로 분쇄하거나 소각</li>
+            </ul>
+        </div>
+
+        <!-- 8 -->
+        <div class="policy-section" id="s8">
+            <h2>제8조 개인정보의 안전성 확보 조치</h2>
+            <p>스튜디오는 개인정보 보호법 제29조에 따라 다음과 같이 안전성 확보에 필요한 기술적·관리적·물리적 조치를 하고 있습니다.</p>
+            <ul>
+                <li>개인정보 취급 직원 최소화 및 정기 교육 실시</li>
+                <li>개인정보에 대한 접근 제한(접근 권한 관리, 비밀번호 정기 변경)</li>
+                <li>개인정보의 암호화 (TLS 1.2 이상 전송 암호화 적용)</li>
+                <li>해킹 등에 대비한 기술적 대책 (보안 점검 및 최신 업데이트 유지)</li>
+                <li>개인정보 처리 시스템 접속 기록의 보관 및 위·변조 방지</li>
+            </ul>
+        </div>
+
+        <!-- 9 -->
+        <div class="policy-section" id="s9">
+            <h2>제9조 쿠키(Cookie) 운용</h2>
+            <p>스튜디오 웹사이트는 방문자에게 최적화된 서비스를 제공하기 위해 쿠키를 사용합니다.</p>
+            <ul>
+                <li><strong>쿠키란?</strong> 웹사이트를 운영하는 데 이용되는 서버가 이용자의 브라우저에 보내는 소량의 정보이며, 이용자 컴퓨터의 하드디스크에 저장됩니다.</li>
+                <li><strong>이용 목적</strong>: 방문자 접속 빈도 파악, 서비스 이용 분석을 통한 개선</li>
+                <li><strong>수집 거부</strong>: 브라우저 설정 → '개인정보 보호 → 쿠키 차단'으로 거부 가능. 단, 거부 시 일부 서비스 이용이 제한될 수 있습니다.</li>
+            </ul>
+        </div>
+
+        <!-- 10 -->
+        <div class="policy-section" id="s10">
+            <h2>제10조 개인정보 보호책임자</h2>
+            <p>스튜디오는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만 처리 및 피해구제 등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+            <div class="policy-contact-box">
+                <p>▸ <strong>개인정보 보호책임자</strong></p>
+                <p>성명: 신유림 &nbsp;|&nbsp; 직위: 대표</p>
+                <p>이메일: <a href="mailto:yulimyj@naver.com">yulimyj@naver.com</a></p>
+                <p>전화: <a href="tel:+82-10-7170-7517">010-7170-7517</a></p>
+            </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="policy-section" id="s11">
+            <h2>제11조 권익침해 구제방법</h2>
+            <p>정보주체는 아래의 기관에 개인정보 침해에 대한 피해구제, 상담 등을 문의하실 수 있습니다.</p>
+            <ul>
+                <li>개인정보 침해신고센터 (한국인터넷진흥원 운영): <a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener"
+                        style="color:var(--gold)">privacy.kisa.or.kr</a> / ☎ 118</li>
+                <li>개인정보 분쟁조정위원회: <a href="https://www.kopico.go.kr" target="_blank" rel="noopener"
+                        style="color:var(--gold)">www.kopico.go.kr</a> / ☎ 1833-6972</li>
+                <li>대검찰청 사이버범죄수사단: <a href="https://www.spo.go.kr" target="_blank" rel="noopener"
+                        style="color:var(--gold)">www.spo.go.kr</a> / ☎ 02-3480-3573</li>
+                <li>경찰청 사이버안전국: <a href="https://cyberbureau.police.go.kr" target="_blank" rel="noopener"
+                        style="color:var(--gold)">cyberbureau.police.go.kr</a> / ☎ 182</li>
+            </ul>
+        </div>
+
+        <!-- 12 -->
+        <div class="policy-section" id="s12">
+            <h2>제12조 개인정보처리방침의 변경</h2>
+            <p>이 개인정보처리방침은 <strong>2026년 03월 02일</strong>부터 적용됩니다.</p>
+            <p>이전 버전의 개인정보처리방침은 문의메일을 통해 확인하실 수 있습니다.</p>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="index.html" class="logo" aria-label="AURUM STUDIO 홈">
+                <span class="logo__icon">✦</span>
+                <span class="logo__text">AURUM<em>STUDIO</em></span>
+            </a>
+            <p class="footer__copy">&copy; 2026 AURUM STUDIO. All rights reserved.</p>
+            <nav aria-label="법적 안내">
+                <ul class="footer__links">
+                    <li><a href="privacy.html" aria-current="page">개인정보처리방침</a></li>
+                    <li><a href="terms.html">이용약관</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll + hamburger (minimal inline for static page)
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 40);
+        }, { passive: true });
+        const hb = document.getElementById('hamburger');
+        const nav = document.querySelector('.nav');
+        hb.addEventListener('click', () => {
+            const o = hb.classList.toggle('open');
+            nav.classList.toggle('open', o);
+            hb.setAttribute('aria-expanded', String(o));
+            document.body.style.overflow = o ? 'hidden' : '';
+        });
+        nav.querySelectorAll('.nav__link, .btn').forEach(l => l.addEventListener('click', () => {
+            hb.classList.remove('open'); nav.classList.remove('open');
+            hb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = '';
+        }));
+    </script>
+</body>
+
+</html>
